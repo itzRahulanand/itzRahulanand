@@ -1,104 +1,49 @@
-# Hi there, I'm Rahul 
+# Hi, I'm Rahul Anand
 
-<p align="center">
-  <img src="https://img.shields.io/badge/BTech-CSE-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-AI%20%7C%20ML%20%7C%20Web%20Development-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Open%20To-Software%20Engineering%20Roles-orange?style=for-the-badge" />
-</p>
+**Final-year B.Tech Computer Science and Engineering student at Manipal University Jaipur (2023–2027).**
+I build full-stack web applications and machine learning systems with Python and JavaScript.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=700&lines=AI+%7C+ML+%7C+Full+Stack+Developer;Building+Real-World+Intelligent+Systems;Passionate+About+Innovation+Through+Code" />
-</p>
-
----
-
-## About Me
-
-I am a 3rd-year BTech Computer Science Engineering student passionate about building impactful software solutions that combine intelligent systems with practical applications.
-
-My interests include:
-
-- Artificial Intelligence and Machine Learning  
-- Full Stack Web Development  
-- Smart Agriculture Technology  
-- Intelligent Automation Systems  
-
-I enjoy solving real-world problems through innovative software engineering.
-
----
-
-## Tech Stack
-
-### Languages
 <p>
-  <img src="https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python" />
-  <img src="https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript" />
-  <img src="https://img.shields.io/badge/C++-black?style=for-the-badge&logo=cplusplus" />
-</p>
-
-### Web Development
-<p>
-  <img src="https://img.shields.io/badge/React-black?style=for-the-badge&logo=react" />
-  <img src="https://img.shields.io/badge/Node.js-black?style=for-the-badge&logo=node.js" />
-  <img src="https://img.shields.io/badge/HTML5-black?style=for-the-badge&logo=html5" />
-  <img src="https://img.shields.io/badge/CSS3-black?style=for-the-badge&logo=css3" />
-</p>
-
-### AI / ML
-<p>
-  <img src="https://img.shields.io/badge/Scikit--Learn-black?style=for-the-badge&logo=scikitlearn" />
-  <img src="https://img.shields.io/badge/Pandas-black?style=for-the-badge&logo=pandas" />
-  <img src="https://img.shields.io/badge/NumPy-black?style=for-the-badge&logo=numpy" />
-</p>
-
-### Tools & Platforms
-<p>
-  <img src="https://img.shields.io/badge/Git-black?style=for-the-badge&logo=git" />
-  <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel" />
-  <img src="https://img.shields.io/badge/Supabase-black?style=for-the-badge&logo=supabase" />
+  <a href="https://www.linkedin.com/in/rahul-anand-7a2804355/"><img src="https://img.shields.io/badge/LinkedIn-Rahul%20Anand-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mrrahul3142@gmail.com"><img src="https://img.shields.io/badge/Email-mrrahul3142%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-Internships-2ea44f?style=flat-square" alt="Open to internships" />
 </p>
 
 ---
 
-## Featured Projects
+## Featured projects
 
-### Crop Recommendation System
-Machine learning-powered crop prediction platform recommending the best crops based on soil and environmental conditions.
-
-### MediRAG
-Medical Retrieval-Augmented Generation platform integrating AI with healthcare information retrieval.
-
-### AI-Powered Web Applications
-Developing intelligent web systems combining strong frontend interfaces with machine learning backend models.
-
----
-
-## Current Goals
-
-- Strengthen Machine Learning Engineering skills  
-- Build scalable AI-powered applications  
-- Improve backend architecture knowledge  
-- Prepare for software engineering opportunities in automobile technology  
+| Project | What it does | Result | Stack |
+|---|---|---|---|
+| [**COVIDSearch**](https://github.com/itzRahulanand/covidsearch) *(team project)* | Searches COVID-19 research papers by fusing BM25 and Sentence-Transformer rankings with Reciprocal Rank Fusion | **nDCG@10 0.648, P@10 0.752** on 50 TREC-COVID topics; +55.9% over dense-only search; <20 ms latency over 10,000 papers | Python, NLTK, Sentence Transformers, SQLite |
+| [**EcoHarvest: Crop Recommendation System**](https://github.com/itzRahulanand/Crop-Recommendation-System) | Recommends the best of 22 crops from 7 soil and climate inputs, served through a Flask REST API and a multi-page web UI | **99.32% accuracy** on a 440-sample hold-out set; Random Forest chosen over XGBoost (98.64%) and SVM (96.82%) | Python, scikit-learn, XGBoost, Flask, JavaScript |
+| [**Crop Yield Prediction**](https://github.com/itzRahulanand/Crop-Yield-Prediction) | Predicts crop yield (tons/ha) from 14 features by merging 19,000+ production records with state-level weather and soil data | **R² 0.947**, MAE 1.03 t/ha; best of 3 benchmarked ensemble models | Python, scikit-learn, pandas, Flask |
+| [**MediRAG**](https://github.com/Aarjav686/MediRAG) *(team project)* | Evidence-grounded symptom triage using retrieval-augmented generation, combining FAISS dense search and BM25 via Reciprocal Rank Fusion, with emergency red-flag detection | **Recall@3 of 100%** on the project's evaluation set, 34 passing tests | Python, FAISS, sentence-transformers, FastAPI, Streamlit |
+| [**Fort St. George AI Museum Guide**](https://github.com/itzRahulanand/fort-george-stories) | Interactive museum guide with a streaming AI chat, exhibit map and virtual timeline | Full-stack app with a serverless chat backend | React, TypeScript, Vite, Tailwind, Supabase |
 
 ---
 
-## Connect With Me
+## Tech stack
 
-<p align="center">
-  <a href="https://github.com/itzRahulanand">
-    <img src="https://img.shields.io/badge/GitHub-itzRahulanand-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
----
-
-## Fun Fact
-
-I enjoy building projects where AI creates measurable real-world impact in agriculture, healthcare, and automation.
+- **Languages:** Python · JavaScript · TypeScript · SQL
+- **Machine learning:** scikit-learn · XGBoost · pandas · NumPy · FAISS
+- **Web:** Flask · REST APIs · React · HTML5 · CSS3 · Tailwind CSS
+- **Data & cloud:** Supabase · Vercel
+- **Tools:** Git · GitHub · VS Code
 
 ---
 
-<p align="center">
-  <i>Always learning. Always building. Always improving.</i>
-</p>
+## Certifications
+
+- Introduction to Large Language Models: Google Cloud (2026)
+- Python Django 101: Simplilearn (2026)
+- Git & GitHub: Master Version Control: ScholarHat (2026)
+- Software Engineering Job Simulation: Accenture via Forage
+- Cyber Security Job Simulation: Deloitte via Forage
+
+---
+
+## Currently
+
+- Looking for **software development and full-stack internships**
+- Deepening my skills in retrieval-augmented generation and ML deployment
