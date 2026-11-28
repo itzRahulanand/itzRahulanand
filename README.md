@@ -1,6 +1,6 @@
 # Hi, I'm Rahul Anand
 
-**Final-year B.Tech Computer Science and Engineering student at Manipal University Jaipur (2023–2027).**
+** B.Tech Computer Science and Engineering student at Manipal University Jaipur (2023–2027).**
 I build full-stack web applications and machine learning systems with Python and JavaScript.
 
 <p>
